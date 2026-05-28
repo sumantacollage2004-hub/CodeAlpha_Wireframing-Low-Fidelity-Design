@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BiteBolt — Food Delivery App Wireframe</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+</head>
+<body>
+
+  <!-- ═══ PAGE HEADER ═══ -->
+  <header class="page-header">
+    <div class="logo">Bite<span class="bolt">Bolt</span> ⚡</div>
+    <p>Low-fidelity mobile wireframe · Food Delivery App · 5 Screens</p>
+  </header>
+
+  <!-- ═══ USER FLOW ═══ -->
+  <div class="flow-section">
+    <div class="flow-title">User Flow</div>
+    <div class="flow-row">
+      <div class="flow-chip">🏠 Home</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-chip">🍽️ Menu</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-chip">🛒 Cart</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-chip">📍 Track</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-chip">👤 Profile</div>
+    </div>
+  </div>
+
+  <!-- ═══ SCREENS GRID ═══ -->
+  <div class="screens-grid">
+
+    <!-- ──────────────────────────── -->
+    <!-- SCREEN 1: HOME               -->
+    <!-- ──────────────────────────── -->
+    <div class="phone-frame">
+      <div class="phone-label"><span class="screen-num">1</span> Home / Discovery</div>
+      <div class="device">
+        <div class="notch"></div>
+        <div class="screen">
+          <!-- Status Bar -->
+          <div class="status-bar">
+            <span>9:41</span>
+            <div class="status-icons">
+              <i class="ti ti-wifi" style="font-size:11px"></i>
+              <i class="ti ti-signal-3g" style="font-size:11px"></i>
+              <i class="ti ti-battery-2" style="font-size:11px"></i>
+            </div>
+          </div>
+
+          <div class="scroll-area">
+            <!-- Hero -->
+            <div class="home-hero">
+              <div class="home-greeting">Good evening,</div>
+              <div class="home-name">Sumanta <em>✦</em></div>
+              <div class="delivery-badge">
+                <span class="dot"></span>
+                Delivering to: MG Road, Bengaluru
+                <i class="ti ti-chevron-down" style="font-size:10px"></i>
+              </div>
+            </div>
+
+            <!-- Search -->
+            <div class="search-wrap">
+              <div class="search-bar">
+                <i class="ti ti-search search-icon"></i>
+                <span class="search-text">Search restaurants, cuisines…</span>
+                <div class="search-filter"><i class="ti ti-adjustments-horizontal" style="font-size:11px"></i></div>
+              </div>
+            </div>
+
+            <!-- Categories -->
+            <div class="section-header">
+              <span class="section-title">Categories</span>
+              <span class="section-link">See all →</span>
+            </div>
+            <div class="category-scroll">
+              <div class="cat-chip">
+                <div class="cat-icon-wrap active">🍕</div>
+                <span class="cat-name">Pizza</span>
+              </div>
+              <div class="cat-chip">
+                <div class="cat-icon-wrap">🍔</div>
+                <span class="cat-name">Burgers</span>
+              </div>
+              <div class="cat-chip">
+                <div class="cat-icon-wrap">🍜</div>
+                <span class="cat-name">Noodles</span>
+              </div>
+              <div class="cat-chip">
+                <div class="cat-icon-wrap">🍱</div>
+                <span class="cat-name">Sushi</span>
+              </div>
+              <div class="cat-chip">
+                <div class="cat-icon-wrap">🌮</div>
+                <span class="cat-name">Tacos</span>
+              </div>
+              <div class="cat-chip">
+                <div class="cat-icon-wrap">🥗</div>
+                <span class="cat-name">Salads</span>
+              </div>
+            </div>
+
+            <!-- Popular -->
+            <div class="section-header">
+              <span class="section-title">Popular Near You</span>
+              <span class="section-link">See all →</span>
+            </div>
+
+            <div class="rest-card">
+              <div class="rest-img">
+                🍕
+                <span class="promo-badge">20% OFF</span>
+                <span class="fav-btn">♡</span>
+              </div>
+              <div class="rest-info">
+                <div class="rest-name">Napoli Pizzeria</div>
+                <div class="rest-meta">
+                  <span class="meta-chip"><span class="rating">★ 4.8</span></span>
+                  <span class="meta-chip"><span class="dot-sep">·</span> 22 min</span>
+                  <span class="meta-chip"><span class="dot-sep">·</span> $1.49 delivery</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="rest-card">
+              <div class="rest-img" style="background:#f5ece4;">
+                🍔
+                <span class="fav-btn">♡</span>
+              </div>
+              <div class="rest-info">
+                <div class="rest-name">The Burger Lab</div>
+                <div class="rest-meta">
+                  <span class="meta-chip"><span class="rating">★ 4.6</span></span>
+                  <span class="meta-chip"><span class="dot-sep">·</span> 30 min</span>
+                  <span class="meta-chip"><span class="dot-sep">·</span> Free delivery</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="rest-card">
+              <div class="rest-img" style="background:#eaf5ee;">
+                🍜
+                <span class="promo-badge">NEW</span>
+                <span class="fav-btn">♥</span>
+              </div>
+              <div class="rest-info">
+                <div class="rest-name">Ramen Republic</div>
+                <div class="rest-meta">
+                  <span class="meta-chip"><span class="rating">★ 4.9</span></span>
+                  <span class="meta-chip"><span class="dot-sep">·</span> 18 min</span>
+                  <span class="meta-chip"><span class="dot-sep">·</span> $0.99 delivery</span>
+                </div>
+              </div>
+            </div>
+            <div style="height:10px;"></div>
+          </div>
+
+          <!-- Bottom Nav -->
+          <nav class="bottom-nav">
+            <div class="nav-item active"><span class="nav-icon"><i class="ti ti-home"></i></span>Home</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-search"></i></span>Search</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-shopping-bag"></i></span>Orders</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-user"></i></span>Profile</div>
+          </nav>
+        </div>
+        <div class="home-bar"></div>
+      </div>
+    </div>
+
+    <!-- ──────────────────────────── -->
+    <!-- SCREEN 2: RESTAURANT MENU    -->
+    <!-- ──────────────────────────── -->
+    <div class="phone-frame">
+      <div class="phone-label"><span class="screen-num">2</span> Restaurant Menu</div>
+      <div class="device">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status-bar">
+            <span>9:43</span>
+            <div class="status-icons">
+              <i class="ti ti-wifi" style="font-size:11px"></i>
+              <i class="ti ti-battery-2" style="font-size:11px"></i>
+            </div>
+          </div>
+
+          <div class="scroll-area">
+            <!-- Restaurant Hero -->
+            <div class="rest-hero">
+              🍕
+              <div class="back-btn"><i class="ti ti-arrow-left" style="font-size:12px"></i></div>
+              <div class="share-btn"><i class="ti ti-share" style="font-size:12px"></i></div>
+            </div>
+
+            <!-- Restaurant Detail -->
+            <div class="rest-detail">
+              <div class="rest-detail-name">Napoli Pizzeria</div>
+              <div class="rest-tags">
+                <span class="tag">Italian</span>
+                <span class="tag">Pizza</span>
+                <span class="tag">Vegetarian</span>
+              </div>
+              <div class="rest-stats">
+                <div class="stat-box">
+                  <div class="stat-val">★ 4.8</div>
+                  <div class="stat-lbl">Rating</div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-val">22 min</div>
+                  <div class="stat-lbl">Delivery</div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-val">$1.49</div>
+                  <div class="stat-lbl">Fee</div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-val">2.1km</div>
+                  <div class="stat-lbl">Away</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Menu Tabs -->
+            <div class="menu-tabs">
+              <div class="menu-tab active">Popular</div>
+              <div class="menu-tab">Pizza</div>
+              <div class="menu-tab">Pasta</div>
+              <div class="menu-tab">Sides</div>
+              <div class="menu-tab">Drinks</div>
+            </div>
+
+            <!-- Menu Items -->
+            <div class="menu-section-title">🔥 Most Ordered</div>
+
+            <div class="menu-item">
+              <div class="menu-item-img">🍕</div>
+              <div class="menu-item-info">
+                <div class="item-name">Margherita Classic</div>
+                <div class="item-desc">San Marzano tomato, fresh mozzarella, basil</div>
+                <div class="item-price">$12.99</div>
+              </div>
+              <div class="add-btn">+</div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-img">🍖</div>
+              <div class="menu-item-info">
+                <div class="item-name">Pepperoni Feast</div>
+                <div class="item-desc">Double pepperoni, smoked provolone, chilli oil</div>
+                <div class="item-price">$15.49</div>
+              </div>
+              <div class="add-btn">+</div>
+            </div>
+
+            <div class="menu-section-title">🍝 Pasta</div>
+
+            <div class="menu-item">
+              <div class="menu-item-img">🍝</div>
+              <div class="menu-item-info">
+                <div class="item-name">Cacio e Pepe</div>
+                <div class="item-desc">Pecorino Romano, black pepper, tonnarelli pasta</div>
+                <div class="item-price">$13.99</div>
+              </div>
+              <div class="add-btn">+</div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-img">🥗</div>
+              <div class="menu-item-info">
+                <div class="item-name">Caesar Salad</div>
+                <div class="item-desc">Romaine, anchovy dressing, parmesan, croutons</div>
+                <div class="item-price">$9.49</div>
+              </div>
+              <div class="add-btn">+</div>
+            </div>
+            <div style="height:10px;"></div>
+          </div>
+
+          <nav class="bottom-nav">
+            <div class="nav-item active"><span class="nav-icon"><i class="ti ti-home"></i></span>Home</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-search"></i></span>Search</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-shopping-bag"></i></span>Orders</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-user"></i></span>Profile</div>
+          </nav>
+        </div>
+        <div class="home-bar"></div>
+      </div>
+    </div>
+
+    <!-- ──────────────────────────── -->
+    <!-- SCREEN 3: CART               -->
+    <!-- ──────────────────────────── -->
+    <div class="phone-frame">
+      <div class="phone-label"><span class="screen-num">3</span> Cart & Checkout</div>
+      <div class="device">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status-bar">
+            <span>9:47</span>
+            <div class="status-icons">
+              <i class="ti ti-wifi" style="font-size:11px"></i>
+              <i class="ti ti-battery-2" style="font-size:11px"></i>
+            </div>
+          </div>
+
+          <div class="scroll-area">
+            <div class="cart-header">
+              <div class="cart-title">Your Cart</div>
+              <div class="cart-subtitle">From Napoli Pizzeria · 3 items</div>
+            </div>
+
+            <!-- Cart Items -->
+            <div class="cart-item">
+              <div class="cart-item-img">🍕</div>
+              <div class="cart-item-info">
+                <div class="cart-item-name">Margherita Classic</div>
+                <div class="cart-item-price">$12.99 each</div>
+              </div>
+              <div class="qty-control">
+                <div class="qty-btn" data-action="dec">−</div>
+                <span class="qty-num">1</span>
+                <div class="qty-btn" data-action="inc">+</div>
+              </div>
+            </div>
+
+            <div class="cart-item">
+              <div class="cart-item-img">🍖</div>
+              <div class="cart-item-info">
+                <div class="cart-item-name">Pepperoni Feast</div>
+                <div class="cart-item-price">$15.49 each</div>
+              </div>
+              <div class="qty-control">
+                <div class="qty-btn" data-action="dec">−</div>
+                <span class="qty-num">2</span>
+                <div class="qty-btn" data-action="inc">+</div>
+              </div>
+            </div>
+
+            <div class="cart-item">
+              <div class="cart-item-img">🥗</div>
+              <div class="cart-item-info">
+                <div class="cart-item-name">Caesar Salad</div>
+                <div class="cart-item-price">$9.49 each</div>
+              </div>
+              <div class="qty-control">
+                <div class="qty-btn" data-action="dec">−</div>
+                <span class="qty-num">1</span>
+                <div class="qty-btn" data-action="inc">+</div>
+              </div>
+            </div>
+
+            <!-- Promo Code -->
+            <div class="promo-section">
+              <div class="promo-box">
+                <span class="promo-icon">🏷️</span>
+                <div class="promo-text">Use code <strong>BOLT20</strong> for 20% off</div>
+                <span class="promo-apply">Apply</span>
+              </div>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="order-summary">
+              <div class="summary-row">
+                <span>Subtotal</span><span>$53.46</span>
+              </div>
+              <div class="summary-row">
+                <span>Delivery fee</span><span>$1.99</span>
+              </div>
+              <div class="summary-row">
+                <span>Discount (BOLT20)</span><span class="savings">−$10.69</span>
+              </div>
+              <div class="summary-row total">
+                <span>Total</span><span class="total-val">$44.76</span>
+              </div>
+            </div>
+
+            <!-- Checkout CTA -->
+            <div class="checkout-btn">
+              <span class="checkout-label">Place Order</span>
+              <span class="checkout-amt">$44.76</span>
+            </div>
+            <div style="height:12px;"></div>
+          </div>
+
+          <nav class="bottom-nav">
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-home"></i></span>Home</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-search"></i></span>Search</div>
+            <div class="nav-item active"><span class="nav-icon"><i class="ti ti-shopping-bag"></i></span>Orders</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-user"></i></span>Profile</div>
+          </nav>
+        </div>
+        <div class="home-bar"></div>
+      </div>
+    </div>
+
+    <!-- ──────────────────────────── -->
+    <!-- SCREEN 4: ORDER TRACKING     -->
+    <!-- ──────────────────────────── -->
+    <div class="phone-frame">
+      <div class="phone-label"><span class="screen-num">4</span> Live Order Tracking</div>
+      <div class="device" id="screen-track">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status-bar">
+            <span>10:02</span>
+            <div class="status-icons">
+              <i class="ti ti-wifi" style="font-size:11px"></i>
+              <i class="ti ti-battery-2" style="font-size:11px"></i>
+            </div>
+          </div>
+
+          <div class="scroll-area">
+            <div class="track-header">
+              <div>
+                <div class="track-title">Live Tracking</div>
+                <div class="track-order-id">Order #BB-40821</div>
+              </div>
+              <i class="ti ti-bell" style="font-size:18px;color:var(--ink-3)"></i>
+            </div>
+
+            <!-- Map Placeholder -->
+            <div class="track-map">
+              <div class="map-grid"></div>
+              <div class="map-route"></div>
+              <div class="map-dot origin"></div>
+              <div class="map-rider">🛵</div>
+              <div class="map-dot dest"></div>
+            </div>
+
+            <!-- ETA -->
+            <div class="track-status">
+              <div class="track-eta">
+                <div class="eta-time">18min</div>
+                <div class="eta-label">estimated arrival</div>
+              </div>
+
+              <!-- Progress Steps -->
+              <div class="progress-steps">
+                <div class="step-item">
+                  <div class="step-dot done">✓</div>
+                  <span class="step-name done">Confirmed</span>
+                </div>
+                <div class="step-connector done"></div>
+                <div class="step-item">
+                  <div class="step-dot done">✓</div>
+                  <span class="step-name done">Preparing</span>
+                </div>
+                <div class="step-connector done"></div>
+                <div class="step-item">
+                  <div class="step-dot active">🛵</div>
+                  <span class="step-name">On the way</span>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-item">
+                  <div class="step-dot">🏠</div>
+                  <span class="step-name">Delivered</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rider Info -->
+            <div class="rider-card">
+              <div class="rider-avatar">🧑</div>
+              <div class="rider-info">
+                <div class="rider-name">Arjun Sharma</div>
+                <div class="rider-meta">★ 4.9 · 1,200+ deliveries</div>
+              </div>
+              <div class="rider-actions">
+                <div class="rider-action-btn"><i class="ti ti-phone" style="font-size:14px"></i></div>
+                <div class="rider-action-btn"><i class="ti ti-message" style="font-size:14px"></i></div>
+              </div>
+            </div>
+
+            <!-- Order Summary Card -->
+            <div style="margin:10px 14px; padding:10px 12px; background:var(--paper-2); border-radius:var(--r-lg);">
+              <div style="font-size:0.5875rem; font-weight:700; color:var(--ink); margin-bottom:6px;">Order Summary</div>
+              <div style="font-size:0.5rem; color:var(--ink-3); line-height:1.8;">
+                1× Margherita Classic &nbsp;·&nbsp; $12.99<br>
+                2× Pepperoni Feast &nbsp;·&nbsp; $30.98<br>
+                1× Caesar Salad &nbsp;·&nbsp; $9.49<br>
+                <span style="color:var(--ink-2); font-weight:700; font-size:0.5625rem;">Total: $44.76</span>
+              </div>
+            </div>
+            <div style="height:10px;"></div>
+          </div>
+
+          <nav class="bottom-nav">
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-home"></i></span>Home</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-search"></i></span>Search</div>
+            <div class="nav-item active"><span class="nav-icon"><i class="ti ti-shopping-bag"></i></span>Orders</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-user"></i></span>Profile</div>
+          </nav>
+        </div>
+        <div class="home-bar"></div>
+      </div>
+    </div>
+
+    <!-- ──────────────────────────── -->
+    <!-- SCREEN 5: PROFILE            -->
+    <!-- ──────────────────────────── -->
+    <div class="phone-frame">
+      <div class="phone-label"><span class="screen-num">5</span> User Profile</div>
+      <div class="device">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status-bar">
+            <span>9:41</span>
+            <div class="status-icons">
+              <i class="ti ti-wifi" style="font-size:11px"></i>
+              <i class="ti ti-battery-2" style="font-size:11px"></i>
+            </div>
+          </div>
+
+          <div class="scroll-area">
+            <!-- Profile Hero -->
+            <div class="profile-hero">
+              <div class="profile-avatar">👤</div>
+              <div class="profile-name">Sumanta Sutradhar</div>
+              <div class="profile-email">sumantasutradhar52@gmail.com</div>
+              <div class="profile-stats">
+                <div class="p-stat">
+                  <div class="p-stat-val">47</div>
+                  <div class="p-stat-lbl">Orders</div>
+                </div>
+                <div class="p-stat">
+                  <div class="p-stat-val">$8 saved</div>
+                  <div class="p-stat-lbl">This month</div>
+                </div>
+                <div class="p-stat">
+                  <div class="p-stat-val">★ 4.9</div>
+                  <div class="p-stat-lbl">Tip rating</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Menu List -->
+            <div class="menu-list">
+              <div class="menu-list-item">
+                <div class="menu-list-icon">📦</div>
+                <div class="menu-list-text">
+                  <div class="menu-list-label">Order History</div>
+                  <div class="menu-list-sub">47 past orders</div>
+                </div>
+                <span class="menu-list-badge">2 NEW</span>
+                <i class="ti ti-chevron-right menu-list-arrow"></i>
+              </div>
+
+              <div class="menu-list-item">
+                <div class="menu-list-icon">❤️</div>
+                <div class="menu-list-text">
+                  <div class="menu-list-label">Saved Restaurants</div>
+                  <div class="menu-list-sub">12 favourites</div>
+                </div>
+                <i class="ti ti-chevron-right menu-list-arrow"></i>
+              </div>
+
+              <div class="menu-list-item">
+                <div class="menu-list-icon">📍</div>
+                <div class="menu-list-text">
+                  <div class="menu-list-label">Saved Addresses</div>
+                  <div class="menu-list-sub">Home, Work, Gym</div>
+                </div>
+                <i class="ti ti-chevron-right menu-list-arrow"></i>
+              </div>
+
+              <div class="menu-list-item">
+                <div class="menu-list-icon">💳</div>
+                <div class="menu-list-text">
+                  <div class="menu-list-label">Payment Methods</div>
+                  <div class="menu-list-sub">Visa •••• 4821</div>
+                </div>
+                <i class="ti ti-chevron-right menu-list-arrow"></i>
+              </div>
+
+              <div class="menu-list-item">
+                <div class="menu-list-icon">🎁</div>
+                <div class="menu-list-text">
+                  <div class="menu-list-label">Offers & Rewards</div>
+                  <div class="menu-list-sub">320 BiteBolt coins</div>
+                </div>
+                <span class="menu-list-badge">3 OFFERS</span>
+                <i class="ti ti-chevron-right menu-list-arrow"></i>
+              </div>
+
+              <div class="menu-list-item">
+                <div class="menu-list-icon">⚙️</div>
+                <div class="menu-list-text">
+                  <div class="menu-list-label">Settings</div>
+                  <div class="menu-list-sub">Notifications, privacy, account</div>
+                </div>
+                <i class="ti ti-chevron-right menu-list-arrow"></i>
+              </div>
+
+              <div class="menu-list-item">
+                <div class="menu-list-icon">🚪</div>
+                <div class="menu-list-text">
+                  <div class="menu-list-label">Log Out</div>
+                  <div class="menu-list-sub"></div>
+                </div>
+                <i class="ti ti-chevron-right menu-list-arrow"></i>
+              </div>
+            </div>
+          </div>
+
+          <nav class="bottom-nav">
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-home"></i></span>Home</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-search"></i></span>Search</div>
+            <div class="nav-item"><span class="nav-icon"><i class="ti ti-shopping-bag"></i></span>Orders</div>
+            <div class="nav-item active"><span class="nav-icon"><i class="ti ti-user"></i></span>Profile</div>
+          </nav>
+        </div>
+        <div class="home-bar"></div>
+      </div>
+    </div>
+
+  </div><!-- /screens-grid -->
+
+  <!-- ═══ DESIGN LEGEND ═══ -->
+  <div class="legend">
+    <h2>Design Annotation Legend</h2>
+    <div class="legend-grid">
+      <div class="legend-item">
+        <div class="legend-label">
+          <span class="swatch" style="background:#0f0e0d;"></span>
+          Ink Black
+        </div>
+        <div class="legend-desc">Primary UI color — nav bars, text, action buttons. Creates strong contrast anchors.</div>
+      </div>
+      <div class="legend-item">
+        <div class="legend-label">
+          <span class="swatch" style="background:#e63f1f;"></span>
+          Bolt Red
+        </div>
+        <div class="legend-desc">CTAs, promotions, active states, brand accent. Used sparingly for urgency.</div>
+      </div>
+      <div class="legend-item">
+        <div class="legend-label">
+          <span class="swatch" style="background:#faf8f4;"></span>
+          Warm Paper
+        </div>
+        <div class="legend-desc">Card & screen backgrounds. Warmer than pure white — reduces eye fatigue.</div>
+      </div>
+      <div class="legend-item">
+        <div class="legend-label">
+          <span class="swatch" style="background:#1a7a4a;"></span>
+          Delivery Green
+        </div>
+        <div class="legend-desc">Live status indicators, delivery confirmation, savings callouts.</div>
+      </div>
+      <div class="legend-item">
+        <div class="legend-label">
+          <span class="swatch" style="background:#c47d0e;"></span>
+          Star Amber
+        </div>
+        <div class="legend-desc">Ratings, waiting-state tracking. Warm but distinct from accent red.</div>
+      </div>
+      <div class="legend-item">
+        <div class="legend-label">
+          <span class="swatch" style="background:#e4dfd5; border:1px solid #ccc;"></span>
+          Surface Grey
+        </div>
+        <div class="legend-desc">Secondary surfaces, map backgrounds, disabled states, separators.</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
